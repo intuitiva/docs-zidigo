@@ -1,0 +1,8 @@
+{
+  "position": 7,
+  "label": "Organizaciones",
+  "link": { "type": "doc", "id": "organizaciones/index" },
+  "collapsible": true,
+  "collapsed": true,
+  "customProps": { "icon": "users" }
+}
