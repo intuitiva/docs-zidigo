@@ -1,0 +1,8 @@
+{
+  "position": 4,
+  "label": "Clientes",
+  "link": { "type": "doc", "id": "clientes/index" },
+  "collapsible": true,
+  "collapsed": true,
+  "customProps": { "icon": "cubes" }
+}
