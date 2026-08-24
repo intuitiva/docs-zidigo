@@ -1,1 +1,445 @@
-/* Placeholder — replaced in the branding commit. */
+/**
+ * Zidigo Docs — custom theme
+ * Palette from the Zidigo product UI (sea + ink + paper).
+ * Headings: Fraunces. Body: Sora.
+ */
+
+@import "@fontsource/sora/400.css";
+@import "@fontsource/sora/600.css";
+@import "@fontsource/sora/700.css";
+@import "@fontsource/fraunces/400.css";
+@import "@fontsource/fraunces/600.css";
+@import "@fontsource/fraunces/700.css";
+
+:root {
+  --ifm-color-primary: #0f6b5c;
+  --ifm-color-primary-dark: #0c5a4e;
+  --ifm-color-primary-darker: #0a4a40;
+  --ifm-color-primary-darkest: #083830;
+  --ifm-color-primary-light: #1a8372;
+  --ifm-color-primary-lighter: #2a9a87;
+  --ifm-color-primary-lightest: #4bb8a5;
+
+  --zidigo-sea: #0f6b5c;
+  --zidigo-sea-deep: #0a4a40;
+  --zidigo-foam: #d7efe8;
+  --zidigo-sand: #c4a574;
+  --zidigo-ink: #102a2e;
+  --zidigo-ink-soft: #3a5559;
+  --zidigo-paper: #f3f6f4;
+  --zidigo-paper-2: #e8eeea;
+  --zidigo-line: color-mix(in srgb, var(--zidigo-ink) 12%, transparent);
+
+  --ifm-font-family-base: "Sora", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --ifm-font-family-heading: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --ifm-heading-font-family: var(--ifm-font-family-heading);
+  --ifm-font-family-monospace: "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
+  --ifm-font-size-base: 16px;
+  --ifm-line-height-base: 1.65;
+  --ifm-h1-font-size: 2.15rem;
+  --ifm-h2-font-size: 1.55rem;
+  --ifm-h3-font-size: 1.22rem;
+  --ifm-heading-letter-spacing: -0.02em;
+  --ifm-heading-weight: 600;
+
+  --ifm-background-color: var(--zidigo-paper);
+  --ifm-background-surface-color: #ffffff;
+  --zidigo-card-bg: #ffffff;
+  --zidigo-card-bg-hover: #f7fbf9;
+  --ifm-heading-color: var(--zidigo-ink);
+  --ifm-font-color-base: var(--zidigo-ink-soft);
+  --ifm-global-radius: 8px;
+  --ifm-code-background: var(--zidigo-paper-2);
+  --ifm-code-color: var(--zidigo-ink);
+  --ifm-navbar-background-color: rgba(243, 246, 244, 0.92);
+  --ifm-footer-background-color: #ffffff;
+  --zidigo-shadow: 0 18px 50px color-mix(in srgb, var(--zidigo-ink) 12%, transparent);
+}
+
+[data-theme="dark"] {
+  --ifm-color-primary: #4bb8a5;
+  --ifm-color-primary-dark: #3aa392;
+  --ifm-color-primary-darker: #2f8f80;
+  --ifm-color-primary-darkest: #247267;
+  --ifm-color-primary-light: #6cc9b8;
+  --ifm-color-primary-lighter: #8fd8cb;
+  --ifm-color-primary-lightest: #b6e8de;
+
+  --zidigo-sea: #4bb8a5;
+  --zidigo-sea-deep: #d7efe8;
+  --zidigo-foam: #163833;
+  --zidigo-sand: #c4a574;
+  --zidigo-ink: #e8f0ea;
+  --zidigo-ink-soft: #9bb0b3;
+  --zidigo-paper: #102a2e;
+  --zidigo-paper-2: #163338;
+  --zidigo-line: color-mix(in srgb, #e8f0ea 14%, transparent);
+
+  --ifm-background-color: var(--zidigo-paper);
+  --ifm-background-surface-color: var(--zidigo-paper-2);
+  --zidigo-card-bg: #163338;
+  --zidigo-card-bg-hover: #1c3d42;
+  --ifm-heading-color: var(--zidigo-ink);
+  --ifm-font-color-base: var(--zidigo-ink-soft);
+  --ifm-navbar-background-color: rgba(16, 42, 46, 0.92);
+  --ifm-footer-background-color: #163338;
+  --ifm-code-background: #1c3d42;
+  --ifm-code-color: var(--zidigo-ink);
+}
+
+html,
+body {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, var(--zidigo-foam) 0%, transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, color-mix(in srgb, var(--zidigo-foam) 55%, transparent) 0%, transparent 50%),
+    var(--ifm-background-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar__title {
+  font-family: var(--ifm-font-family-heading);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.navbar {
+  border-bottom: 1px solid var(--zidigo-line);
+  box-shadow: none;
+  backdrop-filter: saturate(1.2) blur(10px);
+}
+
+.navbar__logo {
+  height: 28px;
+}
+
+.navbar__link:hover {
+  color: var(--zidigo-sea);
+}
+
+.footer {
+  border-top: 1px solid var(--zidigo-line);
+}
+
+.footer__copyright a {
+  color: var(--zidigo-sea);
+}
+
+.theme-doc-sidebar-container {
+  border-right: 1px solid var(--zidigo-line) !important;
+}
+
+.menu__link {
+  border-radius: 8px;
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  background: color-mix(in srgb, var(--zidigo-sea) 12%, transparent);
+  color: var(--zidigo-sea-deep);
+}
+
+[data-theme="dark"] .menu__link--active:not(.menu__link--sublist) {
+  color: var(--zidigo-sea);
+}
+
+.zidigo-sidebar-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 9px;
+  flex-shrink: 0;
+  color: var(--ifm-color-emphasis-600);
+  transition: color 120ms ease;
+}
+
+.menu__link--sublist .zidigo-sidebar-icon {
+  color: var(--zidigo-sea);
+}
+
+.menu__list-item-collapsible:hover .zidigo-sidebar-icon,
+.menu__list-item:not(.menu__list-item--collapsed) > .menu__list-item-collapsible .zidigo-sidebar-icon,
+.menu__list-item-collapsible--active .zidigo-sidebar-icon,
+.menu__link--active:not(.menu__link--sublist) .zidigo-sidebar-icon,
+.menu__link:not(.menu__link--sublist):hover .zidigo-sidebar-icon {
+  color: var(--zidigo-sea-deep);
+}
+
+[data-theme="dark"] .menu__list-item-collapsible:hover .zidigo-sidebar-icon,
+[data-theme="dark"] .menu__list-item:not(.menu__list-item--collapsed) > .menu__list-item-collapsible .zidigo-sidebar-icon,
+[data-theme="dark"] .menu__list-item-collapsible--active .zidigo-sidebar-icon,
+[data-theme="dark"] .menu__link--active:not(.menu__link--sublist) .zidigo-sidebar-icon,
+[data-theme="dark"] .menu__link:not(.menu__link--sublist):hover .zidigo-sidebar-icon {
+  color: var(--zidigo-sea);
+}
+
+.markdown h1:first-child {
+  position: relative;
+  padding-bottom: 0.45rem;
+}
+
+.markdown h1:first-child::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin-top: 12px;
+  border-radius: 2px;
+  background: var(--zidigo-sea);
+}
+
+.markdown img {
+  border: 1px solid var(--zidigo-line);
+  border-radius: 10px;
+}
+
+.admonition,
+.theme-admonition {
+  border-radius: 10px;
+}
+
+.zidigo-hero {
+  position: relative;
+  padding: clamp(44px, 7vh, 80px) 24px 40px;
+  text-align: center;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.zidigo-hero__eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--zidigo-sea);
+  margin: 0 0 20px;
+}
+
+.zidigo-hero__eyebrow::before,
+.zidigo-hero__eyebrow::after {
+  content: "";
+  width: 26px;
+  height: 2px;
+  background: var(--zidigo-sea);
+}
+
+.zidigo-hero__title {
+  margin: 0;
+  line-height: 0;
+}
+
+.zidigo-hero__logo {
+  display: block;
+  width: clamp(220px, 48vw, 420px);
+  height: auto;
+  margin: 0 auto;
+}
+
+.zidigo-hero__subtitle {
+  font-size: 1.05rem;
+  max-width: 38rem;
+  margin: 24px auto 0;
+  color: var(--zidigo-ink-soft);
+  line-height: 1.55;
+  text-wrap: balance;
+}
+
+.zidigo-hero__rule {
+  width: min(460px, 72%);
+  height: 3px;
+  border: 0;
+  margin: 40px auto 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--zidigo-sea) 25%,
+    var(--zidigo-sea) 75%,
+    transparent
+  );
+}
+
+.zidigo-home {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 8px 24px 64px;
+}
+
+.zidigo-section-group {
+  margin-bottom: 40px;
+}
+
+.zidigo-section-group__title {
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--zidigo-ink);
+  margin: 0 0 16px;
+}
+
+.zidigo-section-group__title::after {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 2px;
+  margin-top: 8px;
+  background: var(--zidigo-sea);
+  border-radius: 2px;
+}
+
+[data-theme="dark"] .zidigo-section-group__title {
+  color: var(--zidigo-sea);
+}
+
+.zidigo-card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 640px) {
+  .zidigo-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.zidigo-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--zidigo-card-bg);
+  border: 1px solid var(--zidigo-line);
+  border-radius: 14px;
+  color: var(--zidigo-ink);
+  text-decoration: none;
+  box-shadow: var(--zidigo-shadow);
+  transition: transform 150ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+.zidigo-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--zidigo-sea);
+  background: var(--zidigo-card-bg-hover);
+  text-decoration: none;
+  color: var(--zidigo-ink);
+}
+
+.zidigo-card__icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--zidigo-foam);
+  color: var(--zidigo-sea-deep);
+  flex-shrink: 0;
+}
+
+.zidigo-card__icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.zidigo-card__title {
+  flex: 1;
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+
+.zidigo-card__arrow {
+  color: var(--zidigo-sea);
+  opacity: 0.5;
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.zidigo-card:hover .zidigo-card__arrow {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+.zidigo-404 {
+  text-align: center;
+  padding: 80px 24px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.zidigo-404__code {
+  font-family: var(--ifm-font-family-heading);
+  font-size: clamp(4rem, 12vw, 7rem);
+  font-weight: 700;
+  line-height: 1;
+  margin: 0 0 8px;
+  color: var(--zidigo-sea);
+}
+
+.zidigo-404__title {
+  font-size: 1.6rem;
+  margin: 0 0 12px;
+}
+
+.zidigo-404__text {
+  color: var(--ifm-color-emphasis-600);
+  margin-bottom: 28px;
+}
+
+.zidigo-404__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.zidigo-404__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+.zidigo-404__btn--primary {
+  background: var(--zidigo-sea);
+  color: #f3f6f4;
+  border: 1px solid var(--zidigo-sea);
+}
+
+.zidigo-404__btn--primary:hover {
+  background: var(--zidigo-sea-deep);
+  color: #f3f6f4;
+  text-decoration: none;
+}
+
+.zidigo-404__btn--ghost {
+  background: transparent;
+  color: var(--ifm-color-primary);
+  border: 1px solid var(--zidigo-line);
+}
+
+.zidigo-404__btn--ghost:hover {
+  border-color: var(--zidigo-sea);
+  text-decoration: none;
+}
+
+table {
+  display: table;
+  width: 100%;
+}
+
+.theme-code-block {
+  border-radius: 10px;
+  box-shadow: none;
+  border: 1px solid var(--zidigo-line);
+}

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 40" fill="none">
-  <rect x="0" y="4" width="32" height="32" rx="8" fill="#d7efe8"/>
-  <text x="16" y="26" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#102a2e">Z</text>
-  <text x="44" y="28" font-family="Georgia, serif" font-size="22" font-weight="600" fill="#f3f6f4">Zidigo</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" role="img" aria-label="Zidigo">
+  <rect x="0" y="4" width="40" height="40" rx="11" fill="#d7efe8"/>
+  <path d="M12 14.5h16l-11 19h12" fill="none" stroke="#102a2e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="52" y="33" font-family="Georgia, 'Iowan Old Style', serif" font-size="26" font-weight="600" fill="#e8f0ea">Zidigo</text>
 </svg>
