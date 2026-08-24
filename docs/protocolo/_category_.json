@@ -1,0 +1,8 @@
+{
+  "position": 3,
+  "label": "Protocolo",
+  "link": { "type": "doc", "id": "protocolo/index" },
+  "collapsible": true,
+  "collapsed": true,
+  "customProps": { "icon": "lock" }
+}
