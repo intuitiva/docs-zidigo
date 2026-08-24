@@ -1,0 +1,8 @@
+{
+  "position": 2,
+  "label": "Guía rápida",
+  "link": { "type": "doc", "id": "guia-rapida/index" },
+  "collapsible": true,
+  "collapsed": false,
+  "customProps": { "icon": "rocket" }
+}
