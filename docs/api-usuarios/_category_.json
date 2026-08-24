@@ -1,0 +1,8 @@
+{
+  "position": 6,
+  "label": "API de usuarios",
+  "link": { "type": "doc", "id": "api-usuarios/index" },
+  "collapsible": true,
+  "collapsed": true,
+  "customProps": { "icon": "user-gear" }
+}

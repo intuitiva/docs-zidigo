@@ -1,0 +1,8 @@
+{
+  "position": 5,
+  "label": "Verificar tokens",
+  "link": { "type": "doc", "id": "verificar-tokens/index" },
+  "collapsible": true,
+  "collapsed": true,
+  "customProps": { "icon": "shield-halved" }
+}
