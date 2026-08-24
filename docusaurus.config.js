@@ -44,11 +44,13 @@ const config = {
 
   onBrokenLinks: "throw",
   markdown: {
+    mermaid: true,
     hooks: {
       onBrokenMarkdownLinks: "warn",
       onBrokenMarkdownImages: "ignore",
     },
   },
+  themes: ["@docusaurus/theme-mermaid"],
 
   i18n: {
     defaultLocale: "es",

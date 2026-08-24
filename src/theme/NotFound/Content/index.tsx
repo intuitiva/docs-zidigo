@@ -18,9 +18,9 @@ export default function NotFoundContent({className}: Props): ReactNode {
             <Icon name="house" />
             Volver al inicio
           </a>
-          <a href="/introduccion" className="zidigo-404__btn zidigo-404__btn--ghost">
-            <Icon name="circle-info" />
-            Introducción
+          <a href="/guia-rapida" className="zidigo-404__btn zidigo-404__btn--ghost">
+            <Icon name="rocket" />
+            Guía rápida
           </a>
         </div>
       </div>
