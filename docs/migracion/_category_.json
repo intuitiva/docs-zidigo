@@ -1,0 +1,8 @@
+{
+  "position": 8,
+  "label": "Migración",
+  "link": { "type": "doc", "id": "migracion/index" },
+  "collapsible": true,
+  "collapsed": true,
+  "customProps": { "icon": "arrows-rotate" }
+}

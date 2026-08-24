@@ -1,0 +1,8 @@
+{
+  "position": 9,
+  "label": "Limitaciones",
+  "link": { "type": "doc", "id": "limitaciones/index" },
+  "collapsible": true,
+  "collapsed": true,
+  "customProps": { "icon": "triangle-exclamation" }
+}

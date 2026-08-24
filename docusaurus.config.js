@@ -92,6 +92,16 @@ const config = {
         },
         items: [
           {
+            to: "/guia-rapida",
+            label: "Guía rápida",
+            position: "left",
+          },
+          {
+            to: "/protocolo",
+            label: "Protocolo",
+            position: "left",
+          },
+          {
             href: "https://zidigo.com",
             label: "Zidigo",
             position: "left",
@@ -102,17 +112,28 @@ const config = {
         style: "light",
         links: [
           {
-            title: "Documentación",
-            items: [{ label: "Introducción", to: "/introduccion" }],
+            title: "Empezar",
+            items: [
+              { label: "Introducción", to: "/introduccion" },
+              { label: "Guía rápida", to: "/guia-rapida" },
+              { label: "Entornos", to: "/introduccion/entornos" },
+            ],
           },
           {
-            title: "Producto",
+            title: "Protocolo",
             items: [
-              { label: "Zidigo", href: "https://zidigo.com" },
-              {
-                label: "Intuitiva Solutions",
-                href: "https://www.intuitiva.solutions",
-              },
+              { label: "Authorization code", to: "/protocolo/authorization-code" },
+              { label: "JWT frente a opaco", to: "/protocolo/jwt-vs-opaco" },
+              { label: "Claims", to: "/protocolo/claims" },
+            ],
+          },
+          {
+            title: "Integración",
+            items: [
+              { label: "Tipos de cliente", to: "/clientes" },
+              { label: "Verificar tokens", to: "/verificar-tokens" },
+              { label: "API de usuarios", to: "/api-usuarios" },
+              { label: "Migración", to: "/migracion" },
             ],
           },
         ],
