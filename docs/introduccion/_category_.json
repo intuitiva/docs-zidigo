@@ -1,0 +1,8 @@
+{
+  "position": 1,
+  "label": "Introducción",
+  "link": { "type": "doc", "id": "introduccion/index" },
+  "collapsible": true,
+  "collapsed": false,
+  "customProps": { "icon": "circle-info" }
+}
